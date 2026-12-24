@@ -1,0 +1,22 @@
+{
+  "name": "minecraft-companion",
+  "version": "1.0.0",
+  "description": "A local AI teammate for Minecraft Java Edition that listens, talks, builds, fights and learns what you like",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node --env-file-if-exists=.env index.js"
+  },
+  "author": "Tejeshwar V",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "mineflayer": "^4.39.1",
+    "mineflayer-pathfinder": "^2.4.5",
+    "vec3": "^0.1.10"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.9"
+  }
+}
